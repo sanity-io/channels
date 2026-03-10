@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: channels
+  title: channels
+  links:
+    - url: https://github.com/sanity-io/channels
+      title: Source Code
+      icon: github
+    - url: https://github.com/sanity-io/channels/issues
+      title: Issues
+      icon: github
+spec:
+  type: library
+  owner: group:default/content-lake
+  lifecycle: production
